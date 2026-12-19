@@ -1,0 +1,97 @@
+{
+  "start_subscribe_prompt": "To use the bot, please subscribe to the following channels:",
+
+  "subscribe_confirmed": "✅ Subscription confirmed!",
+
+  "subscribe_not_yet": "You haven't subscribed to all channels yet!",
+
+  "choose_language": "Choose language / Выберите язык / Tilni tanlang:",
+
+  "not_subscribed_short": "Please subscribe to channels first: /start",
+
+  "main_menu": "Main Menu:",
+
+  "btn_create_presentation": "🤖 Create AI Presentation",
+
+  "btn_change_language": "🌐 Change Language",
+
+  "btn_help": "ℹ️ Help",
+
+  "ask_topic": "📝 Enter presentation topic:",
+
+  "topic_too_short": "Topic is too short, please provide more details.",
+
+  "ask_slide_count": "How many slides? (5 to 20, e.g., 10)",
+
+  "invalid_slide_count": "Please enter a number between 5 and 20.",
+
+  "ask_subject": "📚 Which subject or field does the presentation belong to?",
+
+  "btn_subject_it": "💻 Tech & IT",
+
+  "btn_subject_medicine": "🩺 Medicine & Biology",
+
+  "btn_subject_business": "📊 Business & Economics",
+
+  "btn_subject_history": "📜 History & Humanities",
+
+  "btn_subject_science": "📐 Exact Sciences (Math/Physics)",
+
+  "btn_subject_general": "🎨 General / Neutral",
+
+  "ask_design": "🎨 Choose a design style:",
+
+  "design_minimal": "Minimal (clean white)",
+
+  "design_dark": "Dark (dark mode, bright text)",
+
+  "design_business": "Business (blue-gray, formal)",
+
+  "design_fresh": "Fresh (green, natural)",
+
+  "design_creative": "Creative (purple, artistic)",
+
+  "design_warm": "Warm (orange-yellow, friendly)",
+
+  "design_ocean": "Ocean (blue, calm)",
+
+  "design_soft": "Soft (pink, gentle)",
+
+  "design_vintage": "Vintage (brown, classic)",
+
+  "design_elegant": "Elegant (purple-gold, sophisticated)",
+
+  "generating": "⏳ Generating a {slide_count}-slide presentation on '{topic}'...\nThis may take 30-60 seconds.",
+
+  "generation_done": "✅ Done! Sending file...",
+
+  "generation_error": "❌ Error generating presentation. Please try again.",
+
+  "admin_panel_title": "🛠 Admin Panel:",
+
+  "admin_stats_label": "📊 Statistics",
+
+  "admin_broadcast_label": "📢 Broadcast",
+
+  "admin_channels_label": "📡 Manage Channels",
+
+  "admin_stats_text": "📊 Statistics:\n\n👥 Total users: {count}",
+
+  "admin_ask_broadcast_text": "Enter message text for broadcast:",
+
+  "admin_broadcast_sending": "⏳ Sending to {count} users...",
+
+  "admin_broadcast_result": "✅ Sent: {sent}\n❌ Failed: {failed}",
+
+  "admin_channels_title": "📡 Mandatory Channels:",
+
+  "admin_no_channels": "No channels added yet",
+
+  "admin_ask_new_channel": "Send the username of the new channel (e.g., @channel_name):",
+
+  "admin_invalid_channel": "Username must start with '@'. Try again:",
+
+  "admin_channel_added": "✅ {channel} added.\n\n⚠️ Don't forget to make the bot an admin in this channel!",
+
+  "admin_channel_removed": "✅ {channel} removed."
+}

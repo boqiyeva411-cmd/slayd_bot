@@ -1,0 +1,97 @@
+{
+  "start_subscribe_prompt": "Чтобы использовать бота, подпишитесь на следующие каналы:",
+
+  "subscribe_confirmed": "✅ Подписка подтверждена!",
+
+  "subscribe_not_yet": "Вы ещё не подписались на все каналы!",
+
+  "choose_language": "Choose language / Выберите язык / Tilni tanlang:",
+
+  "not_subscribed_short": "Сначала подпишитесь на каналы: /start",
+
+  "main_menu": "Главное меню:",
+
+  "btn_create_presentation": "🤖 Создать AI-презентацию",
+
+  "btn_change_language": "🌐 Изменить язык",
+
+  "btn_help": "ℹ️ Помощь",
+
+  "ask_topic": "📝 Введите тему презентации:",
+
+  "topic_too_short": "Тема слишком короткая, пожалуйста, укажите больше деталей.",
+
+  "ask_slide_count": "Сколько слайдов? (от 5 до 20, например, 10)",
+
+  "invalid_slide_count": "Введите число от 5 до 20.",
+
+  "ask_subject": "📚 К какой области или предмету относится презентация?",
+
+  "btn_subject_it": "💻 Технологии и IT",
+
+  "btn_subject_medicine": "🩺 Медицина и биология",
+
+  "btn_subject_business": "📊 Бизнес и экономика",
+
+  "btn_subject_history": "📜 История и гуманитарные науки",
+
+  "btn_subject_science": "📐 Точные науки (математика/физика)",
+
+  "btn_subject_general": "🎨 Общая / Нейтральная",
+
+  "ask_design": "🎨 Выберите стиль дизайна:",
+
+  "design_minimal": "Minimal (чистый белый)",
+
+  "design_dark": "Dark (тёмный фон, яркий текст)",
+
+  "design_business": "Business (сине-серый, официальный)",
+
+  "design_fresh": "Fresh (зелёный, натуральный)",
+
+  "design_creative": "Creative (фиолетовый, творческий)",
+
+  "design_warm": "Warm (оранжево-жёлтый, тёплый)",
+
+  "design_ocean": "Ocean (синий, спокойный)",
+
+  "design_soft": "Soft (розовый, мягкий)",
+
+  "design_vintage": "Vintage (коричневый, классический)",
+
+  "design_elegant": "Elegant (фиолетово-золотой, изысканный)",
+
+  "generating": "⏳ Создаю презентацию из {slide_count} слайдов на тему «{topic}»...\nЭто может занять 30–60 секунд.",
+
+  "generation_done": "✅ Готово! Отправляю файл...",
+
+  "generation_error": "❌ Ошибка при создании презентации. Попробуйте ещё раз.",
+
+  "admin_panel_title": "🛠 Панель администратора:",
+
+  "admin_stats_label": "📊 Статистика",
+
+  "admin_broadcast_label": "📢 Рассылка",
+
+  "admin_channels_label": "📡 Управление каналами",
+
+  "admin_stats_text": "📊 Статистика:\n\n👥 Всего пользователей: {count}",
+
+  "admin_ask_broadcast_text": "Введите текст сообщения для рассылки:",
+
+  "admin_broadcast_sending": "⏳ Отправка {count} пользователям...",
+
+  "admin_broadcast_result": "✅ Отправлено: {sent}\n❌ Не отправлено: {failed}",
+
+  "admin_channels_title": "📡 Обязательные каналы:",
+
+  "admin_no_channels": "Каналы ещё не добавлены",
+
+  "admin_ask_new_channel": "Отправьте username нового канала (например, @channel_name):",
+
+  "admin_invalid_channel": "Username должен начинаться с '@'. Попробуйте ещё раз:",
+
+  "admin_channel_added": "✅ {channel} добавлен.\n\n⚠️ Не забудьте сделать бота администратором этого канала!",
+
+  "admin_channel_removed": "✅ {channel} удалён."
+}

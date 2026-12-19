@@ -1,0 +1,97 @@
+{
+  "start_subscribe_prompt": "Botdan foydalanish uchun quyidagi kanallarga obuna bo‘ling:",
+
+  "subscribe_confirmed": "✅ Obuna tasdiqlandi!",
+
+  "subscribe_not_yet": "Siz hali barcha kanallarga obuna bo‘lmadingiz!",
+
+  "choose_language": "Choose language / Выберите язык / Tilni tanlang:",
+
+  "not_subscribed_short": "Avval kanallarga obuna bo‘ling: /start",
+
+  "main_menu": "Asosiy menyu:",
+
+  "btn_create_presentation": "🤖 AI taqdimot yaratish",
+
+  "btn_change_language": "🌐 Tilni o‘zgartirish",
+
+  "btn_help": "ℹ️ Yordam",
+
+  "ask_topic": "📝 Taqdimot mavzusini kiriting:",
+
+  "topic_too_short": "Mavzu juda qisqa. Iltimos, batafsilroq ma’lumot kiriting.",
+
+  "ask_slide_count": "Nechta slayd kerak? (5 dan 20 gacha, masalan: 10)",
+
+  "invalid_slide_count": "Iltimos, 5 dan 20 gacha bo‘lgan sonni kiriting.",
+
+  "ask_subject": "📚 Taqdimot qaysi fan yoki sohaga tegishli?",
+
+  "btn_subject_it": "💻 Texnologiya va IT",
+
+  "btn_subject_medicine": "🩺 Tibbiyot va biologiya",
+
+  "btn_subject_business": "📊 Biznes va iqtisodiyot",
+
+  "btn_subject_history": "📜 Tarix va gumanitar fanlar",
+
+  "btn_subject_science": "📐 Aniq fanlar (matematika/fizika)",
+
+  "btn_subject_general": "🎨 Umumiy / Neytral",
+
+  "ask_design": "🎨 Dizayn uslubini tanlang:",
+
+  "design_minimal": "Minimal (oq fon, sodda)",
+
+  "design_dark": "Dark (qora fon, yorqin matn)",
+
+  "design_business": "Business (ko‘k-kulrang, rasmiy)",
+
+  "design_fresh": "Fresh (yashil, tabiiy)",
+
+  "design_creative": "Creative (binafsha, ijodiy)",
+
+  "design_warm": "Warm (to‘q sariq, iliq)",
+
+  "design_ocean": "Ocean (ko‘k, sokin)",
+
+  "design_soft": "Soft (pushti, muloyim)",
+
+  "design_vintage": "Vintage (jigarrang, klassik)",
+
+  "design_elegant": "Elegant (binafsha-oltin, nafis)",
+
+  "generating": "⏳ {slide_count} ta slayddan iborat «{topic}» mavzusidagi taqdimot yaratilmoqda...\nBu jarayon 30–60 soniya davom etishi mumkin.",
+
+  "generation_done": "✅ Tayyor! Fayl yuborilmoqda...",
+
+  "generation_error": "❌ Taqdimot yaratishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+
+  "admin_panel_title": "🛠 Administrator paneli:",
+
+  "admin_stats_label": "📊 Statistika",
+
+  "admin_broadcast_label": "📢 Xabar yuborish",
+
+  "admin_channels_label": "📡 Kanallarni boshqarish",
+
+  "admin_stats_text": "📊 Statistika:\n\n👥 Jami foydalanuvchilar: {count}",
+
+  "admin_ask_broadcast_text": "Xabar matnini kiriting:",
+
+  "admin_broadcast_sending": "⏳ {count} ta foydalanuvchiga yuborilmoqda...",
+
+  "admin_broadcast_result": "✅ Yuborildi: {sent}\n❌ Yuborilmadi: {failed}",
+
+  "admin_channels_title": "📡 Majburiy kanallar:",
+
+  "admin_no_channels": "Hali hech qanday kanal qo‘shilmagan",
+
+  "admin_ask_new_channel": "Yangi kanal username'ini yuboring (masalan, @channel_name):",
+
+  "admin_invalid_channel": "Username '@' belgisi bilan boshlanishi kerak. Qaytadan urinib ko‘ring:",
+
+  "admin_channel_added": "✅ {channel} qo‘shildi.\n\n⚠️ Botni ushbu kanalga administrator qilib qo‘yishni unutmang!",
+
+  "admin_channel_removed": "✅ {channel} o‘chirildi."
+}
